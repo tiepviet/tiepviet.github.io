@@ -4,76 +4,101 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Viet Nguyen</title>
-<meta name="description" content="Software engineer in Japan. VR and 360° video platforms, web apps and AI tools. Author of i18n-hunter.">
+<meta name="description" content="Software engineer in Japan. Web platforms, mobile apps, on-device AI, VR and live video, and connected devices.">
 <link rel="canonical" href="https://tiepviet.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Viet Nguyen">
-<meta property="og:description" content="Software engineer in Japan. VR and 360° video platforms, web apps and AI tools.">
+<meta property="og:description" content="Software engineer in Japan. Web platforms, mobile apps, on-device AI, VR and live video, and connected devices.">
 <meta property="og:url" content="https://tiepviet.github.io/">
 <meta property="og:image" content="https://tiepviet.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon.png" type="image/png">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1130);--ink:light-dark(#0d1533,#eef1ff);--soft:light-dark(#4a5378,#aab4dc);--link:light-dark(#1540d8,#9db3ff);--line:light-dark(#d5dbf2,#26315f)}
+@font-face{font-family:Rubik;src:url(rubik.woff2) format('woff2');font-weight:400 800;font-display:swap}
+:root{--ink:#10183a;--sun:#ffc21a;--blue:#2f62d9;--deep:#16318f}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-header,section,footer{padding:clamp(36px,5vw,72px) max(5vw,20px)}
-header>*,section>*,footer>*{max-width:1120px;margin-inline:auto}
-header{background:#1540d8;color:#fff;padding:0}
-header>*{max-width:none;padding-inline:max(5vw,20px)}
-header>*>*{max-width:1120px;margin-inline:auto}
-h1{overflow:hidden}
-h1{margin-block:0}
-h1 img{display:block;width:105.5%;height:auto;margin-left:-5.5%}
-header p{background:#0b2aa6;font-size:clamp(21px,2.6vw,30px);line-height:1.35;margin:0;padding-block:clamp(24px,3vw,40px)}
-header span{display:block}
-h2{font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.02em;margin-block:0 14px}
-p{margin-block:0 16px}
-section p>span{display:block;max-width:40em}
-a{color:var(--link);text-underline-offset:.2em}
-a:focus-visible{outline:3px solid #ffc21a;outline-offset:3px}
-.go{display:inline-block;padding:11px 20px;border-radius:8px;background:#ffc21a;color:#0d1533;font-weight:600;text-decoration:none}
-.go:hover{background:#ffd152}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block:28px}
-figure{margin:0}
-figcaption{color:var(--soft);font-size:15px;margin-bottom:8px}
-pre{margin:0;padding:20px;border-radius:10px;background:#0b2aa6;color:#fff;font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto}
-mark{background:none;color:#ffc21a}
-.line{border-top:1px solid var(--line)}
-footer{background:#1540d8;color:#fff}
-footer a{color:#fff;font-size:20px;font-weight:600;display:inline-block;padding-block:8px;margin-right:28px}
-@media(max-width:1000px){.pair{grid-template-columns:minmax(0,1fr)}}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 Rubik,"Avenir Next","Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+header{position:relative;background:var(--sun);display:flex;align-items:center;min-height:min(88vh,56vw,860px);padding-left:max(5vw,20px);overflow:hidden}
+.hi{position:relative;z-index:1;width:38vw;padding-block:48px}
+h1{font-size:clamp(60px,9.6vw,164px);line-height:.88;letter-spacing:-.05em}
+.hi p{font-size:clamp(20px,1.9vw,28px);line-height:1.38;max-width:23em;margin-top:clamp(20px,2.6vw,40px);text-wrap:pretty}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:22px;font-weight:500}
+nav a{padding-block:10px}
+header img{position:absolute;right:max(0px,calc(50vw - 860px));bottom:0;height:100%;width:auto;max-width:none}
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
+.wall article{grid-column:span 5;display:flex;flex-direction:column;background:var(--b);color:var(--c,#fff);min-height:0}
+.wall .w{grid-column:span 7}
+.t{padding:clamp(28px,3.4vw,56px) clamp(20px,3.6vw,60px) 20px}
+h3{font-size:clamp(32px,3.6vw,54px)}
+.t p{margin-top:14px;max-width:29em}
+.t a{display:inline-block;margin-top:10px;padding-block:8px;font-weight:500}
+.wall svg{display:block;width:100%;height:auto;margin-top:auto}
+.more{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px 6vw;padding:clamp(48px,7vw,110px) max(5vw,20px)}
+h2{font-size:clamp(34px,4.4vw,66px)}
+.more ul{list-style:none;margin:0;padding:0;font-size:clamp(19px,1.7vw,24px);line-height:1.35}
+.more li a{display:block;padding-block:16px;text-decoration:none;border-bottom:2px solid #34407a}
+.more li:first-child a{padding-top:0}
+.more li a:hover{color:var(--sun);border-color:var(--sun)}
+.more p{margin-top:16px;color:#c3cbee;max-width:24em}
+footer{background:var(--sun);padding:clamp(48px,7vw,110px) max(5vw,20px)}
+footer nav{font-size:clamp(20px,2vw,28px);margin-top:26px}
+@media(max-width:900px){.wall article,.wall .w{grid-column:1/-1;min-height:0}.more{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:780px){header{display:block;padding-inline:20px}.hi{width:auto;padding-block:44px 0}h1{font-size:23vw}header img{position:static;display:block;width:100vw;height:auto;margin-left:-20px}}
 </style>
 </head>
 <body>
 <header>
-<h1><span><img src="hero.svg" alt="Viet Nguyen" width="1200" height="380"></span></h1>
-<p><span>I'm a software engineer in Japan. I build VR and 360° video platforms, web apps and AI tools.</span></p>
+<div class="hi">
+<h1>Viet Nguyen</h1>
+<p>I'm a software engineer in Japan. I build web platforms, mobile apps, on-device AI, VR and live video, and software for connected devices.</p>
+<nav aria-label="Profiles"><a href="https://github.com/tiepviet">GitHub</a><a href="https://blog.vietprohub.com">Blog</a><a href="https://www.linkedin.com/in/tiepviet/">LinkedIn</a><a href="https://x.com/Vietnguyenq">X</a></nav>
+</div>
+<img src="me.webp" alt="Illustrated portrait of Viet in a blue checked shirt" width="1024" height="1024">
 </header>
 <main>
-<section>
-<h2>i18n-hunter</h2>
-<p><span>Finds the hardcoded strings in a Vue or React app, replaces them with i18n calls and adds the keys to your locale file.</span></p>
-<div class="pair">
-<figure><figcaption>Before</figcaption>
-<pre tabindex="0">&lt;h1&gt;<mark>User Information</mark>&lt;/h1&gt;
-&lt;button&gt;<mark>Save Changes</mark>&lt;/button&gt;</pre></figure>
-<figure><figcaption>After</figcaption>
-<pre tabindex="0">&lt;h1&gt;<mark>{{ $t('src.lbl.user_information') }}</mark>&lt;/h1&gt;
-&lt;button&gt;<mark>{{ $t('src.btn.save_changes') }}</mark>&lt;/button&gt;</pre></figure>
+<div class="wall">
+<article class="w" id="ekiben" style="--b:#7cc8f2;--c:#10183a">
+<div class="t"><h3>Ekiben</h3><p>A free block puzzle: pack station bento and collect all 68 on a trip from Aomori to Kagoshima. It runs in the phone's browser.</p><a href="https://ekiben.vietprohub.com/">Play it (Japanese)</a></div>
+<svg viewBox="0 0 700 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#4d74c9" d="M60 340L250 90Q275 62 300 90L500 340Z"/><path fill="#fff" d="M205 150L250 90Q275 62 300 90L346 148L318 138L298 160L274 138L250 162L230 140Z"/><path fill="#58b368" d="M-200 300Q80 220 330 290T900 260V340H-200Z"/><path fill="#2f8a4b" d="M-200 326Q200 290 460 322T900 312V340H-200Z"/><rect x="408" y="26" width="214" height="420" rx="30" fill="#10183a"/><clipPath id="ph"><rect x="417" y="35" width="196" height="400" rx="22"/></clipPath><image href="ekiben.webp" x="417" y="35" width="196" height="392" clip-path="url(#ph)"/></svg>
+</article>
+<article id="kaiwa" style="--b:#16318f">
+<div class="t"><h3>Kaiwa Coach</h3><p>Scores Japanese pronunciation on the phone itself. A Rust engine compares pitch and timing, so the recording never leaves the device.</p><a href="https://work.vietprohub.com/projects/kaiwa-coach">How it works</a></div>
+<svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g stroke="#3f63d6" stroke-width="12" stroke-linecap="round"><path d="M-40 290V310M-12 280V320M16 262V330M44 240V340M72 268V330M100 286V316M128 276V324M156 236V340M184 200V340M212 222V340M240 262V336M268 284V318M296 270V330M324 228V340M352 206V340M380 244V340M408 272V328M436 288V314M464 266V334M492 238V340M520 262V338M548 284V318"/></g><path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 17" d="M-20 210C40 200 70 90 140 84S250 90 300 96S390 190 540 196"/><path fill="none" stroke="#ffc21a" stroke-width="13" stroke-linecap="round" d="M-20 216C44 214 76 104 144 90S246 78 300 104S400 172 540 204"/><g fill="#fff" font-family="Hiragino Sans,Noto Sans JP,sans-serif" font-weight="700" font-size="34" text-anchor="middle"><text x="50" y="66">に</text><text x="150" y="54">ほ</text><text x="250" y="54">ん</text><text x="350" y="66">ご</text></g></svg>
+</article>
+<article id="rotavue" style="--b:#ff7a59;--c:#10183a">
+<div class="t"><h3>Rotavue</h3><p>A desktop app that turns a batch of photos into a 360° view you can spin. Built with Rust, Tauri and Vue. In private preview.</p><a href="https://work.vietprohub.com/projects/rotavue">See the project</a></div>
+<svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><ellipse cx="260" cy="270" rx="226" ry="54" fill="#e65a39"/><ellipse cx="260" cy="260" rx="226" ry="54" fill="#ffb199"/><ellipse cx="260" cy="260" rx="196" ry="42" fill="none" stroke="#10183a" stroke-width="5" stroke-dasharray="3 20" stroke-linecap="round"/><path fill="#2f62d9" d="M168 104L330 84V244L168 262Z"/><path fill="#16318f" d="M330 84L372 72V222L330 244Z"/><path fill="#7fa6f5" d="M168 104L214 91L372 72L330 84Z"/><path fill="#ffc21a" d="M168 128L330 110V126L168 144Z"/><path fill="#c98f00" d="M330 110L372 97V112L330 126Z"/><ellipse cx="240" cy="194" rx="48" ry="50" fill="#10183a"/><ellipse cx="236" cy="194" rx="34" ry="36" fill="#34407a"/><ellipse cx="226" cy="180" rx="10" ry="12" fill="#fff"/><rect x="290" y="140" width="28" height="18" fill="#fff" transform="skewY(-6)" transform-origin="290 140"/><path fill="none" stroke="#10183a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M424 176C470 190 494 210 494 232M494 232L474 220M494 232L506 211"/></svg>
+</article>
+<article class="w" id="sentinel" style="--b:#0f8f7e">
+<div class="t"><h3>SentinelVision Edge</h3><p>Turns low-cost Raspberry Pi cameras into one security system. Each camera detects people on the device and reports to a live control room.</p><a href="https://work.vietprohub.com/projects/sentinel-vision-edge">See the project</a></div>
+<svg viewBox="0 0 700 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#0b7466" d="M-200 270H900V340H-200Z"/><path fill="#ffe9a8" opacity=".32" d="M196 96L700 32V340H420Z"/><path fill="#075348" d="M60 0H96V60H60Z"/><path fill="#fff" d="M40 48L176 66Q196 70 194 88L190 116Q186 132 168 130L34 112Q22 110 24 96L28 60Q30 48 40 48Z"/><path fill="#c7dcd8" d="M24 96L190 116Q186 132 168 130L34 112Q22 110 24 96Z"/><circle cx="172" cy="96" r="22" fill="#10183a"/><circle cx="178" cy="90" r="7" fill="#7cc8f2"/><circle cx="52" cy="78" r="6" fill="#ff7a59"/><g><circle cx="420" cy="140" r="27" fill="#f6bd90"/><path fill="#10183a" d="M392 138Q390 106 422 108Q450 110 448 138Q436 122 392 138Z"/><path fill="#ff7a59" d="M378 226Q378 174 420 174T462 226V262H378Z"/><path fill="#10183a" d="M388 262H416V326H388ZM424 262H452V326H424Z"/></g><g><circle cx="570" cy="164" r="23" fill="#d98f63"/><path fill="#5a3216" d="M546 170Q540 134 572 136Q602 138 594 184Q592 150 546 170Z"/><path fill="#ffc21a" d="M534 238Q534 194 570 194T606 238V268H534Z"/><path fill="#16318f" d="M544 268H567V326H544ZM573 268H596V326H573Z"/></g><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M356 122V96H382M458 96H484V122M484 312V338H458M382 338H356V312"/><path d="M514 146V122H538M602 122H626V146M626 314V338H602M538 338H514V314"/></g></svg>
+</article>
+<article class="w" id="stocks" style="--b:#e8ecfb;--c:#10183a">
+<div class="t"><h3>VietProStocks</h3><p>Answers questions about the Vietnamese stock market and shows its sources. The whole system runs on a Raspberry Pi.</p><a href="https://work.vietprohub.com/projects/vietprostocks">See the project</a></div>
+<svg viewBox="0 0 700 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#0a5c38" d="M150 262L560 262L610 322L100 322Z"/><path fill="#1c8a57" d="M150 252L560 252L610 308L100 308Z"/><g fill="#ffc21a"><path d="M176 260H470L474 266H172ZM168 270H476L480 276H164Z"/></g><path fill="#c3cbee" d="M508 262H562L578 282H518ZM522 288H584L598 304H530Z"/><path fill="#10183a" d="M268 280H372L380 300H260Z"/><g stroke-width="5" stroke="#10183a" stroke-linecap="round"><path d="M170 130V236M230 110V214M290 126V222M350 70V190M410 50V160M470 74V176M530 14V136"/></g><g fill="#2f62d9"><rect x="154" y="160" width="32" height="56" rx="4"/><rect x="214" y="132" width="32" height="62" rx="4"/><rect x="334" y="92" width="32" height="78" rx="4"/><rect x="394" y="70" width="32" height="64" rx="4"/><rect x="514" y="34" width="32" height="80" rx="4"/></g><g fill="#ff7a59"><rect x="274" y="146" width="32" height="50" rx="4"/><rect x="454" y="92" width="32" height="56" rx="4"/></g></svg>
+</article>
+<article id="i18n" style="--b:#ffc21a;--c:#10183a">
+<div class="t"><h3>i18n-hunter</h3><p>A command-line tool that finds hardcoded text in Vue apps and moves it into locale files. Open source, MIT.</p><a href="https://github.com/tiepviet/i18n-hunter">View on GitHub</a></div>
+<svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="600"><rect x="26" y="30" width="330" height="92" rx="16" fill="#fff"/><text x="50" y="84" fill="#10183a">&lt;h1&gt;<tspan fill="#d63f1c">Home</tspan>&lt;/h1&gt;</text><path fill="none" stroke="#10183a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M392 76C440 76 452 108 452 144M452 144L434 126M452 144L470 126"/><rect x="26" y="168" width="468" height="92" rx="16" fill="#10183a"/><text x="50" y="222" fill="#fff">&lt;h1&gt;<tspan fill="#ffc21a">{{ $t('home') }}</tspan>&lt;/h1&gt;</text><path fill="#fff" d="M66 290H476Q492 290 492 306V340H50V306Q50 290 66 290Z"/><text x="74" y="326" fill="#10183a">"home": <tspan fill="#d63f1c">"Home"</tspan></text></g></svg>
+</article>
 </div>
-<p><span>It parses the AST instead of matching text, checks that the new code compiles before writing it, and can roll everything back. TypeScript, MIT.</span></p>
-<p><a class="go" href="https://github.com/tiepviet/i18n-hunter">View on GitHub</a></p>
-</section>
-<section class="line">
-<h2>stock-screener</h2>
-<p><span>Screens, backtests and sends alerts for stocks on the Tokyo Stock Exchange. Python and Streamlit.</span></p>
-<p><a href="https://github.com/tiepviet/stock-screener">See the code</a></p>
+<section class="more">
+<div><h2>I write about what broke</h2><p>Notes from building these projects, on the VietProHub blog.</p></div>
+<ul>
+<li><a href="https://blog.vietprohub.com/posts/ai-delegation-01-scheduled-publish/">Every AI-Run Publish Succeeded. The Article Had Been Wrong for 8 Days.</a></li>
+<li><a href="https://blog.vietprohub.com/posts/habit-haven-03-idempotent-rewards/">Never Grant XP Twice: Idempotent Rewards on Top of Hive (No Transactions)</a></li>
+<li><a href="https://blog.vietprohub.com/posts/kaiwa-coach-rust-speech-engine/">Scoring Japanese Pronunciation on the Phone: DTW, Rust, and the Bugs That Made It Real</a></li>
+<li><a href="https://blog.vietprohub.com/posts/self-hosted-ocr-deepseek-vllm-templates/">Self-Hosted OCR in 2026: DeepSeek-OCR on vLLM vs. Template Pipelines</a></li>
+</ul>
 </section>
 </main>
 <footer>
 <h2>Say hello</h2>
-<nav aria-label="Profiles"><a href="https://github.com/tiepviet">GitHub</a><a href="https://www.linkedin.com/in/tiepviet/">LinkedIn</a><a href="https://x.com/Vietnguyenq">X</a><a href="https://ko-fi.com/tiepviet">Ko-fi</a></nav>
+<nav aria-label="Contact"><a href="https://www.linkedin.com/in/tiepviet/">LinkedIn</a><a href="https://x.com/Vietnguyenq">X</a><a href="https://vietprohub.com">VietProHub</a><a href="https://ko-fi.com/tiepviet">Ko-fi</a></nav>
 </footer>
 </body>
 </html>
